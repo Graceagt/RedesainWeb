@@ -1,0 +1,89 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+.navbar {
+    width: 100%;
+    height: 60px; /* Tinggi navbar */
+    background-color: #DBEAF0; /* Warna latar navbar */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px; /* Padding navbar */
+    position: fixed; /* Mengatur posisi tetap */
+    top: 0; /* Tetap di atas halaman */
+    left: 0; /* Merapat ke sisi kiri */
+    z-index: 1000; /* Pastikan navbar di atas konten lain */
+    border-radius: 0 0 20px 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.logo img {
+    width: 180px; /* Ukuran logo */
+    transition: transform 0.3s ease; /* Transisi halus */
+}
+
+.logo img:hover {
+    animation: tilt-wiggle 0.7s infinite ease-in-out; /* Animasi berulang */
+}
+
+/* Keyframes untuk goyangan miring (serong) */
+@keyframes tilt-wiggle {
+    0%, 100% {
+        transform: translateX(0) rotate(0deg); /* Posisi awal */
+    }
+    25% {
+        transform: translateX(-5px) rotate(-5deg); /* Goyang miring ke kiri */
+    }
+    50% {
+        transform: translateX(5px) rotate(5deg); /* Goyang miring ke kanan */
+    }
+    75% {
+        transform: translateX(-5px) rotate(-5deg); /* Kembali ke kiri */
+    }
+}
+
+.user-icon {
+    display: flex; /* Flexbox untuk penataan */
+    align-items: center; /* Vertically center items */
+    gap: 20px; /* Atur jarak antar ikon (20px) */
+    margin-right: 70px; /* Jarak dari tepi kanan navbar */
+}
+
+.user-icon a img {
+    width: 20px; /* Ukuran ikon */
+    height: 20px; /* Ukuran ikon */
+    transition: transform 0.2s ease-in-out; /* Efek transisi saat hover */
+}
+
+.user-icon a img:hover {
+    transform: scale(1.1); /* Efek membesar saat hover */
+}
+
+
+.menu {
+    display: flex;
+    gap: 80px; /* Jarak antar item menu */
+}
+
+.user-icon a {
+text-decoration: none;
+}
+
+.menu a {
+    text-decoration: none;
+    font-size: 14px; /* Ukuran font */
+    color: black;
+    font-family: 'DM Sans', sans-serif;
+}
+
+.user-icon img {
+    width: 20px;
+    height: 20px;
+}

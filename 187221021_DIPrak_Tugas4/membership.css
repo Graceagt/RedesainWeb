@@ -1,0 +1,159 @@
+/* General styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+    font-family: 'DM Sans', sans-serif;
+}
+
+body {
+    background-image: url('/images/Bg.png'); /* Replace with your image path */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: #333;
+}
+
+/* Main container */
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh; /* Increased height to fill more of the screen */
+    padding: 80px; /* Reduced padding */
+    gap: 30px; /* Space between image and form sections */
+}
+
+
+/* Right section for form */
+.form-section {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Form Container */
+form {
+    width: 2000px;
+    max-width: 500px;
+    padding: 40px 30px; /* Reduced padding */
+    background: linear-gradient(135deg, #e1f5fe, #ffffff);
+    border-radius: 30px;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+    border: 1px solid #c0d5e5;
+    background-image: url('/images/texture.png'); /* Replace with your texture path */
+    background-size: cover;
+}
+
+/* Form Title */
+form h2 {
+    text-align: center;
+    margin-bottom: 20px; /* Reduced margin */
+    font-size: 24px;
+    color: #333;
+}
+
+/* Labels */
+form label {
+    font-weight: bold;
+    margin-bottom: 5px; /* Reduced margin */
+    display: block;
+    color: #555;
+}
+
+/* Input fields */
+input[type="text"], input[type="email"], input[type="password"], input[type="date"], select {
+    width: 100%;
+    padding: 12px 15px; /* Reduced padding */
+    margin: 10px 0 20px; /* Reduced margin */
+    border: 1px solid #b0bec5;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.9);
+    transition: border-color 0.3s;
+}
+
+input[type="text"]:focus, input[type="email"]:focus, input[type="password"]:focus, select:focus {
+    border-color: #4c8baf;
+    outline: none;
+}
+
+/* Submit Button */
+.submit {
+    width: 100%;
+    background: #fdfdfd; /* Default background */
+    color: #000000; /* Corrected text color (use hex code) */
+    border: none;
+    padding: 12px; /* Reduced padding */
+    border-radius: 20px;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s;
+    font-size: 16px;
+    text-align: center;
+    text-decoration: none;
+}
+
+.submit a {
+    text-decoration: none;
+    color: #001416; /* Default text color */
+    display: block; /* Make the link fill the button area */
+}
+
+.submit:hover {
+    background: #167cb8; /* Change background on hover */
+    transform: translateY(-2px); /* Slight lift effect */
+}
+
+.submit:hover a {
+    color: #ffffff; /* Change text color on hover */
+}
+
+.submit button{
+    background: none; /* Menghilangkan warna default */
+    border: none; /* Menghilangkan border */
+    color: inherit; /* Mengikuti warna teks induk */
+    padding: 0; /* Menghapus padding default */
+    font-family: inherit; /* Menggunakan font yang sama dengan induk */
+    cursor: pointer; /* Menambahkan pointer agar terlihat bisa diklik */
+}
+/* Form Toggle Links */
+
+.form-toggle {
+    text-align: center;
+    margin-top: 20px; /* Reduced margin */
+    font-size: 16px;
+    color: #555;
+}
+
+.form-toggle a {
+    color: #001416;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+.form-toggle a:hover {
+    color: #030c0d;
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+        padding: 20px;
+        gap: 20px;
+    }
+
+    .image-section, .form-section {
+        flex: none;
+    }
+
+    form {
+        padding: 30px 20px;
+    }
+}

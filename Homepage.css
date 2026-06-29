@@ -1,0 +1,38 @@
+/* Mengatur ukuran kotak dan margin dasar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 1000px;
+    font-family: Arial, sans-serif;
+}
+
+/* Container untuk konten utama */
+.container {
+    height: 1600px; /* Menyesuaikan tinggi halaman dengan viewport */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-image: url('/images/Bg.png');
+    background-size: cover; /* Background image mencakup seluruh halaman */
+    background-position: center;
+    background-repeat: no-repeat;
+    opacity: 0.9
+}
+
+/* Pengaturan teks */
+h1 {
+    font-size: 48px;
+    color: white;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7); /* Memberi bayangan pada teks */
+}
+
+p {
+    font-size: 24px;
+    color: white;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7); /* Memberi bayangan pada teks */
+}

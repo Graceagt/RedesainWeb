@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="membership.css"> <!-- Your main CSS -->
+    <title>Membership Registration</title>
+</head>
+<body>
+    <!-- Include Navbar -->
+    <div id="navbarsebelum"></div>
+
+    <div class="container">
+        <div class="form-section">
+            <form id="membership-form" onsubmit="return validateForm2()">
+                <h2>Membership Registration</h2>
+
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="username">Username</label>
+                <input type="text" id="username" name="username" required>
+
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" required>
+
+                <label for="confirm-password">Confirm Password</label>
+                <input type="password" id="confirm-password" name="confirm-password" required>
+
+                <label for="birthdate">Birthdate</label>
+                <input type="date" id="birthdate" name="birthdate" required>
+
+                <label for="gender">Gender</label>
+                <select id="gender" name="gender" required>
+                    <option value="">Select...</option>
+                    <option value="male">Male</option>
+                    <option value="female">Female</option>
+                    <option value="other">Other</option>
+                </select>
+
+                <div class="submit">
+                    <button type="button" onclick="validateForm2()">Create Account</button>
+                </div>
+
+                <div class="form-toggle">
+                    <p>Already have an account? <a href="#" id="to-login">Sign in</a></p>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script> <!-- Load your script -->
+</body>
+</html>

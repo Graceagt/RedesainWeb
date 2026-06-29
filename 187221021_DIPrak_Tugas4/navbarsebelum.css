@@ -1,0 +1,91 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+.navbar {
+    width: 100%;
+    height: 60px; /* Tinggi navbar */
+    background-color: #DBEAF0; /* Warna latar navbar */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px; /* Padding navbar */
+    position: fixed; /* Mengatur posisi tetap */
+    top: 0; /* Tetap di atas halaman */
+    left: 0; /* Merapat ke sisi kiri */
+    z-index: 1000; /* Pastikan navbar di atas konten lain */
+    border-radius: 0 0 20px 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.logo img {
+    width: 180px; /* Ukuran logo */
+    transition: transform 0.3s ease; /* Transisi halus */
+}
+
+.logo img:hover {
+    animation: tilt-wiggle 0.7s infinite ease-in-out; /* Animasi berulang */
+}
+
+/* Keyframes untuk goyangan miring (serong) */
+@keyframes tilt-wiggle {
+    0%, 100% {
+        transform: translateX(0) rotate(0deg); /* Posisi awal */
+    }
+    25% {
+        transform: translateX(-5px) rotate(-5deg); /* Goyang miring ke kiri */
+    }
+    50% {
+        transform: translateX(5px) rotate(5deg); /* Goyang miring ke kanan */
+    }
+    75% {
+        transform: translateX(-5px) rotate(-5deg); /* Kembali ke kiri */
+    }
+}
+
+.user-icon {
+    margin-right: 100px; /* Menggeser ikon user lebih ke kiri */
+}
+
+.menu {
+    display: flex;
+    gap: 80px; /* Jarak antar item menu */
+}
+
+.menubutton {
+    display: flex;
+    gap: 10px; /* Jarak antar item menu */
+}
+
+.menu a {
+    text-decoration: none;
+    font-size: 14px; /* Ukuran font */
+    color: black;
+    font-family: 'DM Sans', sans-serif;
+}
+
+.user-icon img {
+    width: 20px;
+    height: 20px;
+}
+
+.menubutton button {
+    background-color: #f4f4f4; /* Warna latar belakang tombol */
+    color: 4c8baf; /* Warna teks */
+    border: none; /* Hapus border default */
+    border-radius: 15px; /* Sudut membulat */
+    padding: 10px 20px; /* Padding untuk tombol */
+    font-size: 14px; /* Ukuran font */
+    cursor: pointer; /* Ubah kursor saat hover */
+    transition: background-color 0.3s ease; /* Transisi halus */
+}
+
+.menubutton button:hover {
+    background-color: #ffffff; /* Warna saat hover */
+}

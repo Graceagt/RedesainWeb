@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="Homepage.css"> <!-- Your main CSS -->
+    <title>Website with Background Image</title>
+    <style>
+        .ToInspireCreativityThroughTheArts {
+            width: 760.20px;
+            height: 58.25px;
+            right: 555px;
+            top: 340px;
+            position: absolute;
+            opacity: 0.70;
+            color: black;
+            font-size: 25px;
+            font-family: 'DM Sans', sans-serif;
+            font-weight: 500;
+            line-height: 28px;
+            word-wrap: break-word;
+        }
+
+        .Image3 {
+            width: 480px;
+            height: 350px;
+            left: 720px;
+            top: 130px;
+            position: absolute;
+            box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25) inset;
+        }
+
+        .WelcomeToRiversideArtCenter {
+            width: 760.20px;
+            height: 500px;
+            right: 390px;
+            top: 220px;
+            position: absolute;
+            color: rgba(0, 0, 0, 0.80);
+            font-size: 40px;
+            font-family: 'DM Sans', sans-serif;
+            font-weight: 700;
+            line-height: 50px;
+            word-wrap: break-word;
+            text-align: left;
+        }
+            
+
+        .Rectangle2 {
+            width: 400px;
+            height: 300px;
+            top: 590px;
+            left: 750px;
+            position: absolute;
+            background: #d8e8ee;
+            box-shadow: 2px 2px 2px rgba(0, 0, 0, 0.25);
+            border-radius: 28px;
+        }
+
+        .MissionStatement {
+            width: 345px;
+            height: 28.27px;
+            position: absolute;
+            text-align: center;
+            color: black;
+            font-size: 20px;
+            font-family: 'DM Sans', sans-serif;
+            font-weight: 700;
+            line-height: 32px;
+            word-wrap: break-word;
+            left: 780px;
+            top: 610px;
+        }
+
+        .RACDescription {
+            width: 320px;
+            height: 340.18px;
+            position: absolute;
+            text-align: justify;
+            color: black;
+            font-size: 13px;
+            font-family: 'DM Sans', sans-serif;
+            font-weight: 400;
+            line-height: 20px;
+            word-wrap: break-word;
+            left: 785px;
+            top: 650px;
+        }
+
+        .Image4 {
+            width: 460px;
+            height: 280px;
+            position: absolute;
+            left: 120px;
+            top: 600px;
+        }
+
+        .Center {
+            width: 760.20px;
+            height: 68px;
+            position: absolute;
+            text-align: center;
+            color: rgba(0, 0, 0, 0.80);
+            font-size: 30px;
+            font-family: 'DM Sans', sans-serif;
+            font-weight: 700;
+            line-height: 70px;
+            word-wrap: break-word;
+            left: 250px;
+            top: 1000px;
+        }
+
+        .Image5, .Image6, .Image7, .Image8 {
+            width: 200px;
+            height: 180px;
+            position: absolute;
+        }
+
+        .Image5 { left: 80px; top: 1100px; }
+        .Image6 { left: 380px; top: 1100px; } /* 300px dari .Image5 */
+        .Image7 { left: 680px; top: 1100px; } /* 300px dari .Image6 */
+        .Image8 { left: 980px; top: 1100px; } /* 300px dari .Image7 */
+
+
+        .Membership, .Classes, .Exhibits, .Events {
+            position: absolute;
+            text-align: center;
+            color: black;
+            font-size: 15px;
+            font-family: 'DM Sans', sans-serif;
+            font-weight: 700;
+            line-height: 70px;
+            word-wrap: break-word;
+        }
+
+        .Membership { left: 130px; top: 1280px; }
+        .Exhibits { left: 1050px; top: 1280px; }
+        .Events { left: 450px; top: 1280px; }
+        .Classes { left: 750px; top: 1280px; }
+
+        .Description {
+            width: 200px;
+            height: 332px;
+            position: absolute;
+            text-align: justify;
+            color: black;
+            font-size: 13px;
+            font-family: 'DM Sans', sans-serif;
+            font-weight: 400;
+            line-height: 24px;
+            word-wrap: break-word;
+        }
+
+        .Description1 { left: 70px; top: 1340px; }
+        .Description2 { left: 980px; top: 1340px; }
+        .Description3 { left: 680px; top: 1340px; }
+        .Description4 { left: 380px; top: 1340px; }
+
+        /* Optional: Add additional styling to ensure layout works well */
+        .container {
+            position: relative; /* Make container position relative for absolute positioning of children */
+            padding-top: 100px; /* Add padding for navbar */
+        }
+
+
+
+
+    </style>
+</head>
+<body>
+    <!-- Background Layer -->
+    <div class="background-layer"></div>
+
+    <!-- Include Navbar -->
+    <div id="navbar"></div>
+
+    <div class="container">
+        <!-- Content 1 -->
+            <div class="ToInspireCreativityThroughTheArts">To inspire creativity through the arts.</div>
+            <img class="Image3" src="/images/content.png" alt="Artistic Image" />
+            <div class="WelcomeToRiversideArtCenter">WELCOME TO <br/>RIVERSIDE ART CENTER</div>
+        </div>
+
+          <!-- Content 2 -->
+            <div class="Rectangle2"></div>
+            <div class="MissionStatement">MISSION STATEMENT</div>
+            <div class="RACDescription">
+                The Riverside Art Center (RAC) is a non-profit arts corporation dedicated to the promotion of fine art. RAC serves the greater Wapakoneta area, providing art related, educational opportunities through classes, lectures and demonstrations. RAC also provides a venue for local artists to work, display and sell their artwork. The RAC provides these opportunities for all persons, regardless of age, social status, gender/gender orientation, politics, religious affiliation.
+            </div>
+            <img class="Image4" src="/images/content2.png" alt="Artistic Image" />
+        </div>
+        
+         <!-- Content3 -->
+            <div class="Center">OUR FEATURES</div>
+            <img class="Image5" src="images/membership.png" alt="Feature 1" />
+            <img class="Image6" src="images/event.png" alt="Feature 2" />
+            <img class="Image7" src="images/classes.png" alt="Feature 3" />
+            <img class="Image8" src="images/exhibits.png" alt="Feature 4" />
+
+            <div class="Membership">Membership</div>
+            <div class="Exhibits">Exhibits</div>
+            <div class="Events">Events</div>
+            <div class="Classes">Classes</div>
+
+            <div class="Description Description1">
+                Are you an artist? Do you have self-made pieces of artwork around your house you want to show to the world? Become a member and showcase your art today!
+            </div>
+            <div class="Description Description2">
+                Exhibits from local artists, members of the Riverside Art Center and students at local schools are held throughout the year.
+            </div>
+            <div class="Description Description3">
+                Stenciling, Journaling, Stain Glass and Canvas painting are just a few of the classes you can experience at the Riverside Art Center.
+            </div>
+            <div class="Description Description4">
+                Numerous events are held every year at the Riverside Art Center. Meet and greet with artists, fine art and wine tasting, bourbon & cigar as well as benefit nights.
+            </div>
+        </div>
+    </div>
+
+
+    </div>
+
+    <!-- Include Footer -->
+    <div id="footer"></div>
+
+    <script src="script.js"></script> <!-- Load your script -->
+</body>
+</html>
